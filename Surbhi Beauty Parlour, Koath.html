@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Surbhi Beauty Parlour, Koath</title>
+<meta name="claude:search" content="Website for Surbhi Beauty Parlour on Main Road, Koath, a women-only salon. Visitors browse services by category, pick some and send a booking request on WhatsApp. Soft modern design in rose and berry.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500&family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff5f8;--card:#ffffffb8;--ink:#3b0a24;--mute:#7d4a63;--rose:#d6176f;--line:#d6176f26;--a:#ff9ac4;--b:#ffcf9f;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#1c0712;--card:#ffffff10;--ink:#ffeaf2;--mute:#d3a5bb;--rose:#ff5ca5;--line:#ff5ca533;--a:#8a1250;--b:#6b2b3a}}
+:root[data-theme=dark]{--bg:#1c0712;--card:#ffffff10;--ink:#ffeaf2;--mute:#d3a5bb;--rose:#ff5ca5;--line:#ff5ca533;--a:#8a1250;--b:#6b2b3a}
+*{box-sizing:inherit;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 84px)}
+body{background:var(--bg);color:var(--ink);font:300 17px/1.6 Outfit,system-ui,sans-serif;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:300;line-height:1.08}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
+.w{max-width:1040px;margin:auto;padding:0 20px}
+.glass{background:var(--card);border:1px solid var(--line);backdrop-filter:blur(14px)}
+nav{position:sticky;top:calc(env(safe-area-inset-top,0px) + 10px);z-index:5;max-width:640px;width:calc(100% - 24px);margin:10px auto;border-radius:50px;display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 8px 8px 20px}
+nav b{font:500 20px Fraunces,serif}nav span{display:flex;gap:16px;align-items:center}
+.btn{display:inline-block;border:0;border-radius:50px;background:var(--rose);color:var(--bg);font:600 16px Outfit,sans-serif;padding:12px 26px;cursor:pointer}
+.ghost{background:none;color:var(--ink);box-shadow:inset 0 0 0 1px var(--rose)}
+.hero{position:relative;text-align:center;padding:80px 20px 70px}
+.hero::before,.hero::after{content:"";position:absolute;z-index:-1;width:360px;height:360px;border-radius:50%;filter:blur(60px);background:var(--a);left:-80px;top:0}
+.hero::after{background:var(--b);left:auto;right:-80px;top:160px}
+h1{font-size:clamp(52px,12vw,128px);letter-spacing:-.03em}
+.hero p{max-width:480px;margin:22px auto;color:var(--mute);font-size:19px}
+.bento{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.bento div{border-radius:28px;padding:26px}
+.bento h3{font-size:30px;margin-bottom:8px}
+.bento p{color:var(--mute)}
+section{padding:64px 0 0}
+h2{font-size:clamp(36px,7vw,60px);margin-bottom:22px}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:4px 4px 16px}
+.tabs button{white-space:nowrap;padding:9px 20px}
+.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.chip{min-height:84px;border-radius:22px;padding:16px;text-align:left;font:400 17px/1.3 Outfit,sans-serif;color:var(--ink);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--rose);color:var(--bg)}
+form{border-radius:32px;padding:28px;display:grid;gap:14px}
+input{width:100%;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:12px 16px;margin-top:4px}
+#sum{color:var(--mute)}
+footer{text-align:center;padding:64px 20px 40px}
+footer a{display:inline-block;margin:4px 10px;border-bottom:1px solid var(--rose)}
+@media(max-width:460px){nav span a:not(.btn){display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<nav class="glass"><b>Surbhi</b><span><a href="#services">Services</a><a href="#about">About</a><a class="btn" href="#book">Book</a></span></nav>
+<header class="hero">
+<h1>Surbhi<br>Beauty Parlour</h1>
+<p>A women-only beauty studio on Main Road, Koath. Caring for brides, families and everyday glow since 1998.</p>
+<a class="btn" href="#services">Explore services</a> <a class="btn ghost" href="tel:+919304009567">Call us</a>
+</header>
+<main class="w">
+<section id="about"><div class="bento">
+<div class="glass"><h3>Bridal studio</h3><p>Makeup, hair, draping, mehndi and complete bridal packages.</p></div>
+<div class="glass"><h3>Learn parlour work</h3><p>Beauty parlour training is taught here. Call to ask about joining.</p></div>
+<div class="glass"><h3>Saree finishing</h3><p>Saree fall and pico work at fair prices.</p></div>
+</div></section>
+<section id="services"><h2>Choose your services</h2>
+<div class="tabs" id="tabs"></div><div class="list" id="list"></div></section>
+<section id="book"><h2>Book your visit</h2>
+<form class="glass" onsubmit="return false">
+<p id="sum" aria-live="polite"></p>
+<label>Your name<input id="nm" autocomplete="name"></label>
+<label>Preferred date<input id="dt" type="date"></label>
+<a class="btn" id="wa" target="_blank" rel="noopener" style="text-align:center">Send booking on WhatsApp</a>
+</form></section>
+</main>
+<footer><h2>Visit us</h2><p>Main Road, Koath</p>
+<p><a href="tel:+919304009567">93040 09567</a><a href="tel:+919142934971">91429 34971</a></p>
+<p><a target="_blank" rel="noopener" href="https://www.instagram.com/Surbhi_beauty_parlour_koath/">Instagram</a><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Surbhi+Beauty+Parlour+Main+Road+Koath">Find us on the map</a></p></footer>
+<script>
+const M={Bridal:"Bridal Makeup|Bridal Hairstyle|Bridal Draping|Bridal Facial|Bridal Waxing|Bridal Mehndi|Bridal Manicure & Pedicure|Complete Bridal Package",
+Makeup:"Basic Makeup|Party Makeup|Engagement Makeup|Reception Makeup|Bihari Bridal Makeup|HD Makeup|Eye Makeup|Saree / Dupatta Draping|Makeup + Hairstyle Package",
+Hair:"Hair Cutting|Kids Hair Cutting|Layer Cut|Step Cut|U Cut|V Cut|Front & Side Flicks|Hair Wash|Blow Dry|Hair Styling|Hair Spa|Smoothening|Straightening|Hair Colouring|Root Touch-up|Highlighting",
+Skin:"Basic Cleanup|Fruit Facial|Gold Facial|Pearl Facial|Diamond Facial|De-tan|Bleach|Face Pack",
+Threading:"Eyebrow|Upper Lips|Forehead|Chin|Full Face Threading",
+Waxing:"Full Arms|Half Arms|Full Legs|Half Legs|Under Arms|Full Body Wax|Back Wax|Stomach Wax",
+"Nails & mehndi":"Manicure|Pedicure|Nail Paint|Nail Art|Gel Nail Extension|Poly Gel Nail Extension|Nail Extension Removal|Mehndi"};
+const S=new Set;let cur="Bridal";
+function draw(){
+tabs.innerHTML=Object.keys(M).map(k=>`<button class="btn ${k==cur?'':'ghost'}" data-k="${k}" aria-pressed="${k==cur}">${k}</button>`).join('');
+list.innerHTML=M[cur].split('|').map(x=>`<button class="chip glass" aria-pressed="${S.has(x)}">${x}</button>`).join('')}
+function link(){const p=[...S];
+sum.textContent=p.length?'Selected: '+p.join(', '):'Tap services above to add them here. Ask us for prices.';
+let t='Hello, I would like to book an appointment.';
+if(nm.value)t+='\nName: '+nm.value;if(dt.value)t+='\nDate: '+dt.value;if(p.length)t+='\nServices: '+p.join(', ');
+wa.href='https://wa.me/919304009567?text='+encodeURIComponent(t)}
+tabs.onclick=e=>{const k=e.target.dataset.k;if(k){cur=k;draw()}};
+list.onclick=e=>{const b=e.target.closest('.chip');if(!b)return;const x=b.textContent;S.has(x)?S.delete(x):S.add(x);b.setAttribute('aria-pressed',S.has(x));link()};
+nm.oninput=dt.oninput=link;draw();link();
+</script></body></html>
